@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Open a trade account — Pharmahive</title>
+<link rel="stylesheet" href="./vendor/google-fonts/fonts.css">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#F5F7F6;font-family:Inter,system-ui,sans-serif;color:#1D2B36}
+a{color:#0B6468;text-decoration:none}a:hover{color:#0F2A3D}
+h1,h2,h3{font-family:'Space Grotesk',system-ui,sans-serif}
+.wrap{max-width:1200px;margin:0 auto;padding:0 24px}
+.btn{display:inline-block;padding:14px 22px;border-radius:8px;font-weight:700;font-size:16px;border:0;cursor:pointer;font-family:inherit}
+.btn-dark{background:#0F2A3D;color:#fff}.btn-dark:hover{background:#163A52;color:#fff}
+.btn-gold{background:#E8A317;color:#0F2A3D}.btn-gold:hover{background:#F2C14E;color:#0F2A3D}
+.card{background:#fff;border:1px solid #E1E7E5;border-radius:20px;padding:40px}
+.eyebrow{margin:0 0 10px;font-size:14px;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;color:#0B6468}
+form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 20px}
+.full{grid-column:1 / -1}
+label{display:block;font-size:14px;font-weight:600;color:#0F2A3D;margin-bottom:6px}
+label .opt{font-weight:400;color:#6B7A85}
+input,select,textarea{width:100%;padding:12px 14px;border:1px solid #C9D3D0;border-radius:8px;font:inherit;font-size:15px;background:#fff;color:#1D2B36}
+input:focus,select:focus,textarea:focus{outline:2px solid #0B6468;outline-offset:0;border-color:#0B6468}
+textarea{min-height:120px;resize:vertical}
+.check{display:flex;gap:10px;align-items:flex-start;font-size:14px;line-height:1.5;color:#4A5A66;font-weight:400}
+.check input{width:auto;margin-top:3px}
+.note{font-size:14px;line-height:1.55;color:#4A5A66;margin:0}
+.notice{display:none;background:#E4EFEE;border-radius:12px;padding:16px 18px;font-size:15px;line-height:1.55;color:#0F2A3D}
+.notice.show{display:block}
+.side li{display:flex;gap:12px;margin-bottom:14px;font-size:16px;line-height:1.5}
+.side li span{color:#0B6468;font-weight:700}
+@media (max-width:640px){form{grid-template-columns:1fr}.card{padding:28px 22px}h1{font-size:36px!important}}
+</style>
+</head>
+<body>
+<div style="background:#0F2A3D;color:#D6E2E8;font-size:13px">
+<div class="wrap" style="padding-top:10px;padding-bottom:10px;display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between">
+<span>MHRA-licensed wholesale dealer · WDA(H) 62247</span>
+<span>Trade customers only · Delivering to business addresses across mainland UK</span>
+</div></div>
+<header style="background:#fff;border-bottom:1px solid #E1E7E5">
+<div class="wrap" style="padding-top:16px;padding-bottom:16px;display:flex;flex-wrap:wrap;align-items:center;gap:16px 32px;justify-content:space-between">
+<a href="./" aria-label="The Pharmahive — home" style="display:flex;align-items:center;gap:14px">
+<img src="./assets/8a926c8aafcec9486849274cdaa56dc4.png" alt="" style="height:52px;width:auto;display:block">
+<img src="./assets/a3d0f10fedd98145186343e09b5a158b.png" alt="The Pharmahive" style="height:22px;width:auto;display:block">
+</a>
+<nav aria-label="Main" style="display:flex;flex-wrap:wrap;gap:8px 28px;font-size:15px;font-weight:500">
+<a href="./#products" style="color:#1D2B36">Products</a>
+<a href="./#storage" style="color:#1D2B36">Storage</a>
+<a href="./#distribution" style="color:#1D2B36">Distribution</a>
+<a href="./#customers" style="color:#1D2B36">Who we supply</a>
+<a href="./#compliance" style="color:#1D2B36">Compliance</a>
+<a href="./#contact" style="color:#1D2B36">Contact</a>
+</nav>
+<div style="display:flex;gap:12px;flex-wrap:wrap">
+<a href="signin.html" style="padding:12px 18px;border:1px solid #0F2A3D;border-radius:8px;color:#0F2A3D;font-weight:600;font-size:15px">Sign in</a>
+<a href="account.html" style="padding:12px 18px;background:#0F2A3D;border-radius:8px;color:#fff;font-weight:600;font-size:15px">Open a trade account</a>
+</div></div></header>
+<section style="background:#0F2A3D;color:#fff"><div class="wrap" style="padding-top:64px;padding-bottom:72px">
+<p style="margin:0 0 14px;font-size:14px;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;color:#F2C14E">Trade accounts</p>
+<h1 style="margin:0 0 18px;font-size:50px;line-height:1.05;letter-spacing:-1.2px">Open a trade account</h1>
+<p style="margin:0;font-size:18px;line-height:1.6;color:#C9D7DE;max-width:640px">Tell us about your business and registration. We verify every customer before any medicine is supplied — most applications are checked within one working day.</p>
+</div></section>
+<main class="wrap" style="padding-top:56px;padding-bottom:96px;display:flex;flex-wrap:wrap;gap:28px;align-items:flex-start">
+<div class="card" style="flex:2 1 560px;min-width:0">
+<h2 style="margin:0 0 24px;font-size:28px;color:#0F2A3D">Your business</h2>
+<form id="mailform" data-subject="Trade account application" novalidate>
+<div><label for="business">Business name</label><input id="business" name="business" type="text" data-label="Business name" placeholder="" required></div>
+<div><label for="btype">Business type</label><select id="btype" name="btype" data-label="Business type" required><option value="">Please choose…</option><option>Community pharmacy</option><option>Aesthetic clinic</option><option>GP / dispensing practice</option><option>Private clinic or hospital</option><option>Licensed wholesaler (WDA)</option><option>Other healthcare business</option></select></div>
+<div><label for="contact">Contact name</label><input id="contact" name="contact" type="text" data-label="Contact name" placeholder="" required></div>
+<div><label for="role">Job title</label><input id="role" name="role" type="text" data-label="Job title" placeholder="" required></div>
+<div><label for="email">Email</label><input id="email" name="email" type="email" data-label="Email" placeholder="" required></div>
+<div><label for="phone">Phone</label><input id="phone" name="phone" type="tel" data-label="Phone" placeholder="" required></div>
+<div class="full"><label for="address">Delivery address (business premises)</label><textarea id="address" name="address" data-label="Delivery address (business premises)" placeholder="" required></textarea></div>
+<div><label for="regtype">Registration type</label><select id="regtype" name="regtype" data-label="Registration type" required><option value="">Please choose…</option><option>GPhC (pharmacy premises)</option><option>GMC</option><option>NMC</option><option>GDC</option><option>HCPC</option><option>MHRA WDA</option><option>CQC</option><option>Other</option></select></div>
+<div><label for="regno">Registration / licence number</label><input id="regno" name="regno" type="text" data-label="Registration / licence number" placeholder="" required></div>
+<div><label for="prescriber">Responsible prescriber or pharmacist (if different) <span class="opt">(optional)</span></label><input id="prescriber" name="prescriber" type="text" data-label="Responsible prescriber or pharmacist (if different)" placeholder=""></div>
+<div><label for="companyno">Companies House number <span class="opt">(optional)</span></label><input id="companyno" name="companyno" type="text" data-label="Companies House number" placeholder=""></div>
+<div class="full"><label for="needs">What would you like to order? <span class="opt">(optional)</span></label><textarea id="needs" name="needs" data-label="What would you like to order?" placeholder="e.g. cold-chain lines, aesthetic POMs, weekly top-up orders"></textarea></div>
+<div class="full"><label class="check"><input type="checkbox" required data-label="Confirms supply only to a registered healthcare business">I confirm this account is for a registered healthcare business and understand Pharmahive will verify our registration before supplying any medicine.</label></div>
+<div class="full" style="display:flex;flex-wrap:wrap;gap:14px;align-items:center"><button class="btn btn-gold" type="submit">Send application</button><p class="note">Submitting opens a pre-filled email to our team.</p></div>
+<div id="sent" class="notice full">Your email app should now open with your details filled in — just press send. If nothing opens, email us at <a href="mailto:gabriel@thepharmahive.com">gabriel@thepharmahive.com</a> or call +44 7582 796674.</div></form></div>
+<aside class="card side" style="flex:1 1 300px;min-width:0">
+<p class="eyebrow">What happens next</p>
+<ul style="margin:0 0 20px;padding:0;list-style:none">
+<li><span>1</span>We check your registration against the GPhC, GMC, NMC or MHRA register.</li>
+<li><span>2</span>We confirm your delivery address is your registered business premises.</li>
+<li><span>3</span>Your account is opened and you can order by phone, email or online.</li>
+</ul>
+<p class="note">Questions? <a href="mailto:gabriel@thepharmahive.com">gabriel@thepharmahive.com</a><br>+44 7582 796674 · Mon–Fri, 8am–4pm</p>
+</aside></main>
+<footer style="background:#0F2A3D;color:#C9D7DE">
+<div class="wrap" style="padding-top:48px;padding-bottom:24px;display:flex;flex-wrap:wrap;gap:40px;justify-content:space-between;font-size:15px;line-height:1.8">
+<div style="flex:1 1 280px"><img src="./assets/c2fb73de5ac66695d04aca7dcc548cbd.png" alt="The Pharmahive — Innovative Health Solutions" style="height:96px;width:auto;display:block;margin:0 0 16px"><p style="margin:0">Pharmaceutical storage and distribution for UK healthcare businesses.</p></div>
+<div style="flex:1 1 200px"><p style="margin:0 0 8px;font-weight:600;color:#fff">Address</p><p style="margin:0">G60, Regus Altrincham<br>249 Lynnfield House, Church Street<br>Altrincham, WA14 4DZ</p></div>
+<div style="flex:1 1 200px"><p style="margin:0 0 8px;font-weight:600;color:#fff">Contact</p><p style="margin:0"><a href="tel:+447582796674" style="color:#fff">+44 7582 796674</a><br><a href="mailto:gabriel@thepharmahive.com" style="color:#fff">gabriel@thepharmahive.com</a><br>Monday–Friday, 8am–4pm</p></div>
+</div>
+<div class="wrap" style="padding-top:20px;padding-bottom:32px;border-top:1px solid #2A4A5E;font-size:13px;color:#9FB6C3">© 2026 Pharmahive Ltd · Registered Number: 15203878 · Wholesale Dealer's Licence No: WDA(H) 62247 · Supply to registered healthcare businesses only</div>
+</footer>
+
+<script>
+(function(){
+  var form = document.getElementById('mailform');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    if(!form.reportValidity()) return;
+    var lines = [];
+    form.querySelectorAll('[data-label]').forEach(function(el){
+      var v = el.type === 'checkbox' ? (el.checked ? 'Yes' : 'No') : el.value.trim();
+      if(v) lines.push(el.dataset.label + ': ' + v);
+    });
+    var subject = form.dataset.subject + (form.elements.business ? ' — ' + form.elements.business.value.trim() : '');
+    var href = 'mailto:gabriel@thepharmahive.com?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(lines.join('\n'));
+    window.location.href = href;
+    document.getElementById('sent').classList.add('show');
+  });
+})();
+</script>
+</body>
+</html>
