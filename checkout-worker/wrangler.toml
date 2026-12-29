@@ -1,0 +1,9 @@
+name = "pharmahive-checkout"
+main = "worker.js"
+compatibility_date = "2026-01-01"
+
+[vars]
+SITE_URL = "https://thepharmahive.com"
+# "manual" reserves the money until you press Capture in Stripe.
+# "automatic" charges the card straight away.
+CAPTURE_METHOD = "manual"

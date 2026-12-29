@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Order online — Pharmahive</title>
+<link rel="stylesheet" href="./vendor/google-fonts/fonts.css">
+<style>
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{margin:0;background:#F5F7F6;font-family:Inter,system-ui,sans-serif;color:#1D2B36;font-size:16px;line-height:1.5}
+a{color:#0B6468}a:hover{color:#0F2A3D}
+h1,h2{font-family:'Space Grotesk',system-ui,sans-serif;color:#0F2A3D}
+h1{margin:0 0 8px;font-size:32px;line-height:1.12;letter-spacing:-.6px;outline:0}
+button,input{font:inherit;color:inherit}
+button{cursor:pointer;touch-action:manipulation}
+:focus-visible{outline:2px solid #0B6468;outline-offset:2px}
+.col{max-width:640px;margin:0 auto;padding-left:20px;padding-right:20px}
+header{background:#fff;border-bottom:1px solid #E1E7E5}
+header .col{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:12px;padding-bottom:12px}
+header a{display:flex;align-items:center;gap:10px;text-decoration:none;font-size:14px;font-weight:600}
+header img{display:block;width:auto}
+#preview{background:#F2C14E;color:#0F2A3D;font-size:14px;font-weight:600}
+#preview .col{padding-top:8px;padding-bottom:8px}
+#progress{display:flex;gap:8px;list-style:none;margin:0 auto;padding-top:20px;padding-bottom:0;font-size:13px;color:#4A5A66}
+#progress li{flex:1;border-top:4px solid #D5DEDB;padding-top:6px}
+#progress .on{border-color:#0B6468}#progress [aria-current]{color:#0F2A3D;font-weight:600}
+main{padding-top:28px;padding-bottom:120px}
+.lead{margin:0 0 24px;font-size:18px;color:#4A5A66}
+.note{margin:12px 0;font-size:14px;color:#4A5A66}
+.error{margin:12px 0;font-weight:600;color:#A3261B}.error:empty{display:none}
+.btn{display:inline-block;min-height:50px;padding:12px 22px;border:0;border-radius:8px;font-weight:700}
+.btn:disabled{opacity:.65;cursor:wait}
+.btn-gold{background:#E8A317;color:#0F2A3D}.btn-gold:hover{background:#F2C14E}
+.btn-dark{background:#0F2A3D;color:#fff}.btn-dark:hover{background:#163A52}
+.btn-plain{background:#fff;color:#0F2A3D;border:1px solid #0F2A3D}.btn-plain:hover{background:#E4EFEE}
+.wide{display:block;width:100%;margin-top:12px}
+.card{background:#fff;border:1px solid #E1E7E5;border-radius:14px;padding:20px;margin-top:20px}
+.how{margin:0 0 28px;padding:0;list-style:none;counter-reset:n}
+.how li{counter-increment:n;display:flex;align-items:center;gap:14px;padding:10px 0;font-size:17px;font-weight:500}
+.how li::before{content:counter(n);flex:none;width:36px;height:36px;border-radius:50%;background:#F2C14E;color:#0F2A3D;font:700 17px/36px 'Space Grotesk',sans-serif;text-align:center}
+.check{display:flex;gap:12px;align-items:flex-start;font-size:15px}
+.check input{flex:none;width:22px;height:22px;margin:0;accent-color:#0B6468}
+input[type=search],form input:not([type=radio]){width:100%;min-height:48px;padding:10px 14px;border:1px solid #87958F;border-radius:8px;background:#fff}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 8px}
+.chips button{min-height:40px;padding:6px 14px;border:1px solid #C9D3D0;border-radius:20px;background:#fff;font-size:14px;font-weight:500}
+.chips [aria-pressed=true]{background:#0F2A3D;border-color:#0F2A3D;color:#fff}
+.group{margin:24px 0 8px;font-size:18px}
+.rows{list-style:none;margin:0;padding:0 16px;background:#fff;border:1px solid #E1E7E5;border-radius:14px}
+.rows li{display:flex;justify-content:space-between;gap:14px;padding:14px 0}
+.rows li+li{border-top:1px solid #E1E7E5}
+.what{min-width:0}.what strong{display:block;font-weight:600;line-height:1.35}.what>span{font-size:14px;color:#4A5A66}
+.tag{display:inline-block;margin:6px 6px 0 0;padding:1px 8px;border-radius:4px;background:#E4EFEE;color:#0B4B4E;font-size:12px;font-weight:600}
+.tag-cold{background:#DCE9F7;color:#174A7C}
+.buy{flex:none;display:flex;flex-direction:column;align-items:flex-end;justify-content:space-between;gap:8px;width:132px;font-variant-numeric:tabular-nums}
+.add{min-height:44px;width:132px;border:1px solid #0F2A3D;border-radius:8px;background:#fff;color:#0F2A3D;font-weight:600}.add:hover{background:#E4EFEE}
+.stepper{display:flex;width:132px;border:1px solid #0F2A3D;border-radius:8px;overflow:hidden}
+.stepper button{width:44px;height:42px;padding:0;border:0;background:#0F2A3D;color:#fff;font-size:20px}
+.stepper input{width:42px;padding:0;border:0;text-align:center;font-weight:600;background:#fff}
+.stepper :focus-visible{outline-offset:-3px;outline-color:#F2C14E}.stepper input:focus-visible{outline-color:#0B6468}
+.empty{padding:24px 0}
+#bar{position:fixed;inset:auto 0 0;background:#0F2A3D;color:#fff;padding-bottom:env(safe-area-inset-bottom)}
+#bar>div{max-width:640px;margin:0 auto;padding:12px 20px;display:flex;align-items:center;justify-content:space-between;font-size:14px}
+#bar b{display:block;font-size:20px;line-height:1.2}
+form>div{margin-top:16px}
+form label:not(.option),legend{display:block;margin-bottom:6px;padding:0;font-size:14px;font-weight:600;color:#0F2A3D}
+small{display:block;font-size:13px;color:#4A5A66}
+fieldset{margin:24px 0;padding:0;border:0;min-width:0}
+.option{display:flex;align-items:flex-start;gap:12px;padding:14px;margin-bottom:8px;background:#fff;border:1px solid #C9D3D0;border-radius:8px}
+.option:has(:checked){border-color:#0B6468;box-shadow:inset 0 0 0 1px #0B6468}
+.option input{flex:none;width:20px;height:20px;margin:2px 0 0;accent-color:#0B6468}.option span:nth-child(2){flex:1}
+.lines{list-style:none;margin:0;padding:0}
+.lines li{display:flex;justify-content:space-between;gap:16px;padding-bottom:12px}
+.lines span:last-child,dd{font-variant-numeric:tabular-nums}
+dl{margin:0;display:grid;gap:6px 16px}dd{margin:0;overflow-wrap:anywhere}
+.sums{grid-template-columns:1fr auto;padding:14px 0;border-top:1px solid #E1E7E5}.sums dd{text-align:right}
+.total{font-size:20px;font-weight:700;color:#0F2A3D}
+.who{grid-template-columns:84px minmax(0,1fr);padding-top:14px;border-top:1px solid #E1E7E5;font-size:15px}.who dt{color:#4A5A66}
+.edit{display:flex;gap:20px;margin:8px 0 12px}.edit button{min-height:44px;padding:0;border:0;background:none;color:#0B6468;font-weight:600;text-decoration:underline}
+.ref{margin:0 0 16px;font-size:14px;color:#4A5A66}.ref b{display:block;font-size:20px;color:#0F2A3D}
+.ref:last-child{margin:0}
+footer{padding-top:20px;padding-bottom:28px;border-top:1px solid #E1E7E5;font-size:13px;color:#4A5A66}
+body:has(#bar:not([hidden])) footer{padding-bottom:110px}body:has(#bar:not([hidden])) main{padding-bottom:40px}
+main:not(:has(.rows)){padding-bottom:56px}
+@media print{.noprint,header a:last-child{display:none}body{background:#fff}.card{border:0;padding:0}}
+</style>
+</head>
+<body>
+<div id="preview" hidden><div class="col">Preview: sample products and prices, not for real orders</div></div>
+<header><div class="col">
+<a href="./" aria-label="The Pharmahive, home"><img src="./assets/8a926c8aafcec9486849274cdaa56dc4.png" alt="" style="height:40px"><img src="./assets/a3d0f10fedd98145186343e09b5a158b.png" alt="The Pharmahive" style="height:16px"></a>
+<a href="tel:+447582796674">Call us</a>
+</div></header>
+<ol id="progress" class="col" aria-label="Progress" hidden></ol>
+<main id="app" class="col"><noscript>Online ordering needs JavaScript. Please email gabriel@thepharmahive.com or call +44 7582 796674.</noscript></main>
+<footer class="col">Pharmahive Ltd · Registered Number: 15203878 · Wholesale Dealer's Licence No: WDA(H) 62247 · Supply to registered healthcare businesses only. Controlled drugs are not supplied.</footer>
+<div id="bar" role="region" aria-label="Your order" hidden></div>
+<script type="module" src="./order/app.js"></script>
+</body>
+</html>
